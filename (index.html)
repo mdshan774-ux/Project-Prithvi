@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Prithvi - World Changer</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; margin: 0; padding: 0; text-align: center; }
+        .header { background: #008080; color: white; padding: 20px; border-radius: 0 0 20px 20px; }
+        .impact-meter { background: white; margin: 20px; padding: 15px; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 15px; }
+        .card { background: white; padding: 20px; border-radius: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card i { font-size: 30px; display: block; margin-bottom: 10px; }
+        .edu { border-top: 5px solid #ffcc00; }
+        .water { border-top: 5px solid #00aaff; }
+        .poverty { border-top: 5px solid #ff6600; }
+        .btn-scan { background: #008080; color: white; border: none; padding: 15px 30px; border-radius: 50px; font-size: 18px; margin-top: 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>PROJECT PRITHVI</h1>
+        <p>Global Impact Leader: <b>Visionary</b></p>
+    </div>
+
+    <div class="impact-meter">
+        <h2 style="color: #008080;">120</h2>
+        <p>Logon ki madad hui (Impact Points)</p>
+    </div>
+
+    <div class="grid">
+        <div class="card edu">
+            <span>📚</span>
+            <h3>Edu-Lens</h3>
+        </div>
+        <div class="card water">
+            <span>💧</span>
+            <h3>Aqua-Scan</h3>
+        </div>
+        <div class="card poverty">
+            <span>💰</span>
+            <h3>Skill-Mint</h3>
+        </div>
+        <div class="card">
+            <span>🌍</span>
+            <h3>Global Map</h3>
+        </div>
+    </div>
+
+    <button class="btn-scan" onclick="startScan()">📷 SCAN TO SOLVE</button>
+
+    <script>
+        function startScan() {
+            alert("AI Camera Starting... Taiyar ho jaiye duniya badalne ke liye!");
+            // Yahan hum AI logic connect karenge
+        }
+    </script>
+
+</body>
+</html>
